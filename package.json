@@ -1,0 +1,14 @@
+{
+  "name": "respeecher-vapi",
+  "version": "3.0.0",
+  "description": "Vapi + Respeecher Theo British voice middleware",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
